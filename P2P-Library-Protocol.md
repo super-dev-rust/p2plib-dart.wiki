@@ -79,7 +79,8 @@ Peers using the P2P protocol exchange packets of such structure:
 During the initialization phase, every Peer follows this procedure:
 1. Initialize a pair of public and private Signing keys which will be used to Sign the Packets
 2. Initialize a pair of public and private Encryption keys which will be used to Encrypt the payload of the Packets
-3. (optional) Start listening to the incoming Packets
+3. (optional) Ping some bootstrap set of Peers and their Addresses, checking their availability and registering this Peer on their side
+4. (optional) Start listening to the incoming Packets
 
 When receiving a Packet, the Peer must:
 1. Check the length of the datagram against the minimal possible length:
